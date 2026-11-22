@@ -1,14 +1,14 @@
 {
  "schema": 1,
- "version": "2026-11-19T11:54:46Z",
- "built": "2026-11-19",
+ "version": "2026-11-22T17:30:13Z",
+ "built": "2026-11-22",
  "states": {
   "MA": {
    "path": "ma.json",
    "name": "Massachusetts",
-   "sha256": "82642914a65b924b45711274fad25d5ee862f5d05454ce0350a18c485ef9919e",
+   "sha256": "4a5a7d3189698db02704bc4a7e80035f7d568318255779fbf7e9c2c5c551747e",
    "bytes": 72734,
-   "built": "2026-11-19"
+   "built": "2026-11-22"
   },
   "AK": {
    "path": "ak.json",
@@ -41,8 +41,8 @@
   "CA": {
    "path": "ca.json",
    "name": "California",
-   "sha256": "7578cf2db66107a3fca069437c7f49003b4ba6549439b518870e44d86392d658",
-   "bytes": 66908,
+   "sha256": "edda351b28df37de4c905938d7fcc511b35055672f0bd2ba224050cc599f0ad3",
+   "bytes": 90155,
    "built": "2026-11-14"
   },
   "CO": {
@@ -139,8 +139,8 @@
   "LA": {
    "path": "la.json",
    "name": "Louisiana",
-   "sha256": "41d2c7db57e2b30f6b26b6b8906bb611c0b24ad6e2ec3ddb4f68ed6d09c2cd7a",
-   "bytes": 38186,
+   "sha256": "270b622e643056d51f38932dca08fd6fcd730dd8b4081a1e9abcdb6d0d5b2e61",
+   "bytes": 49264,
    "built": "2026-11-18"
   },
   "MD": {
@@ -188,8 +188,8 @@
   "MT": {
    "path": "mt.json",
    "name": "Montana",
-   "sha256": "4140e67f17a92c3518c5721031a1eb68c44b012b2d5cffbc522d2652a2f80c42",
-   "bytes": 51291,
+   "sha256": "fc94908b79b761de1c5fa5ff7fb67078edf44072e3a55bd56ee96b12ea065714",
+   "bytes": 56513,
    "built": "2026-11-18"
   },
   "NC": {
@@ -209,15 +209,15 @@
   "NE": {
    "path": "ne.json",
    "name": "Nebraska",
-   "sha256": "a9eb2c5d430bf905c6e7e608acfad9de19d5347c039211da6f0cb82d00138a38",
-   "bytes": 19603,
+   "sha256": "4f161d814067bc68d7783e246bcf6edc71fb35ae7e4940635124168771919e5c",
+   "bytes": 25318,
    "built": "2026-11-18"
   },
   "NH": {
    "path": "nh.json",
    "name": "New Hampshire",
-   "sha256": "b5d11130f2626e62317a37c436ecb26b4a346a2dda0efa51c7b8e048bc4f22d0",
-   "bytes": 216059,
+   "sha256": "1693e981f26f13dc443d346bda9a88216553aab7ce43655731c9f9b219043086",
+   "bytes": 222596,
    "built": "2026-11-18"
   },
   "NJ": {
