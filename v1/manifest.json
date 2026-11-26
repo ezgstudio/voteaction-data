@@ -1,62 +1,62 @@
 {
  "schema": 1,
- "version": "2026-11-22T17:30:13Z",
- "built": "2026-11-22",
+ "version": "2026-11-26T01:07:13Z",
+ "built": "2026-11-25",
  "states": {
   "MA": {
    "path": "ma.json",
    "name": "Massachusetts",
-   "sha256": "4a5a7d3189698db02704bc4a7e80035f7d568318255779fbf7e9c2c5c551747e",
+   "sha256": "9ba809ca54925d00c587d8c67da77e85d115b89f0ee6119f902e022330aa34c5",
    "bytes": 72734,
-   "built": "2026-11-22"
+   "built": "2026-11-25"
   },
   "AK": {
    "path": "ak.json",
    "name": "Alaska",
-   "sha256": "81c22f3b8ee79fc241fa3a9ae9a7177a8d7f32dd036622ee2d0d252b2ec0a38d",
-   "bytes": 21074,
+   "sha256": "9e9b4718feefbabb809b6afda401891513a4199f95bacd8f0789b184146d57d5",
+   "bytes": 21140,
    "built": "2026-11-18"
   },
   "AL": {
    "path": "al.json",
    "name": "Alabama",
-   "sha256": "b9c93c2f48a4b2010066209924fe0b7be098d42eea80ab6ed5478749f02ce8a8",
-   "bytes": 40555,
+   "sha256": "82ab1070edf67d85f5c63031e061ffbb629e03f65046c08e3fdd6c8b89fede1a",
+   "bytes": 40558,
    "built": "2026-11-18"
   },
   "AR": {
    "path": "ar.json",
    "name": "Arkansas",
-   "sha256": "f3bbfbd8eeed119d63eeb421ea38443918a0e5c011fdc18e1de0cb9ef02e330e",
+   "sha256": "cb89858cfb83c2611c2bb0b1212626ce4f7b75ac720303fca1c0840c8672e858",
    "bytes": 45168,
    "built": "2026-11-18"
   },
   "AZ": {
    "path": "az.json",
    "name": "Arizona",
-   "sha256": "190f8338cb79a2131d52196353251db29ecefc235e92488bb371bf5247b3513c",
-   "bytes": 39762,
+   "sha256": "538f7fbf8bfc4e9e19dd06216493ae51cd7a8eb23a44db2d77c80b3993fd2c21",
+   "bytes": 39765,
    "built": "2026-11-15"
   },
   "CA": {
    "path": "ca.json",
    "name": "California",
-   "sha256": "edda351b28df37de4c905938d7fcc511b35055672f0bd2ba224050cc599f0ad3",
-   "bytes": 90155,
+   "sha256": "10e0c02a6c71e590de8df152fcf5ad77e041b96f8453edeaf2e86e7d2200e8dd",
+   "bytes": 90121,
    "built": "2026-11-14"
   },
   "CO": {
    "path": "co.json",
    "name": "Colorado",
-   "sha256": "5ae8cfa075240f18ed5293e2406354e7e5278ee8bec96b74ff8f6729f1f56055",
+   "sha256": "ddabe75aedd7527ba938291ffd59f693c3233aea247a2fc9cec9753bc8c82d02",
    "bytes": 37539,
    "built": "2026-11-17"
   },
   "CT": {
    "path": "ct.json",
    "name": "Connecticut",
-   "sha256": "407bbd0a8579d59328791ff50d5ed23cef2c70dc2c27b7f442aa1beb72fb017f",
-   "bytes": 63072,
+   "sha256": "eab72fe94bf6f7b1f38c2f9b15182b93e9438f22dc762f3749adcd1e3b245024",
+   "bytes": 63169,
    "built": "2026-11-14"
   },
   "DC": {
@@ -69,210 +69,210 @@
   "DE": {
    "path": "de.json",
    "name": "Delaware",
-   "sha256": "cad975a50fdf1ed577b7357d14460786919b4cf27f666b272677ec83f964e495",
+   "sha256": "2d72756042da255be1c790a6faef099635c64119969e4aedc0165f95302df7d7",
    "bytes": 15515,
    "built": "2026-11-18"
   },
   "FL": {
    "path": "fl.json",
    "name": "Florida",
-   "sha256": "a2bce869546868db899fd0b71e1caaf032594a951a8280e479485f3005702256",
+   "sha256": "ce1faa4dba48d6e5b46234e6635624c43764a7a303b39cb10f03d4e35404073c",
    "bytes": 52412,
    "built": "2026-11-14"
   },
   "GA": {
    "path": "ga.json",
    "name": "Georgia",
-   "sha256": "c51d2e90991ff3fa2e0676bb6391680088e32a7eddc9409e632f5f3d54e782b6",
-   "bytes": 79818,
+   "sha256": "fc4526dd5fbe5da950b785be415ed87a1e5518f8e8ae5cfbc051468b7c4ba1b6",
+   "bytes": 79822,
    "built": "2026-11-15"
   },
   "HI": {
    "path": "hi.json",
    "name": "Hawaii",
-   "sha256": "ebe8e81a805907de61ebfacfec978510cf1de870bcfe8cdbccba46f5e90a5964",
+   "sha256": "586842440ef6a9271184c98905de030e803214e2eac25831a0d6cea7786b3b4f",
    "bytes": 21262,
    "built": "2026-11-18"
   },
   "IA": {
    "path": "ia.json",
    "name": "Iowa",
-   "sha256": "9859a8cd0c8a5e447ca306cff2d6d7818d2200796fe2ed9fe9248278031f6fbe",
-   "bytes": 51666,
+   "sha256": "8ee8dc68c756fb5b4eabbd92357e31bf57a68f720b42e62362386a6ed442ecd2",
+   "bytes": 51670,
    "built": "2026-11-18"
   },
   "ID": {
    "path": "id.json",
    "name": "Idaho",
-   "sha256": "f60b3a436635e6b6bf36f4c97067e428c1ca0b2f8c5467149b03088ad980f2f5",
+   "sha256": "caed8b6ed505d874dc586bd29ffbade42201bc7524ebf6cc03fb21782904e337",
    "bytes": 33741,
    "built": "2026-11-18"
   },
   "IL": {
    "path": "il.json",
    "name": "Illinois",
-   "sha256": "9073cfa7ccf7b2dcd8c30b2a27d04f63276473948325daa2a69f4e944729aefe",
+   "sha256": "54e958ca76ce4ca4906c3bc254ab91ebd078461bbadce641971b5476d0be667f",
    "bytes": 56980,
    "built": "2026-11-14"
   },
   "IN": {
    "path": "in.json",
    "name": "Indiana",
-   "sha256": "df8eb2dfabb90aa0635030a1bef78221ad293d2ea1cf20f596c962d862bbf2a1",
+   "sha256": "a9fdd00127a3a1628349c99e0c6310430b391271a4ce0606e2aab3389dab1e61",
    "bytes": 46048,
    "built": "2026-11-17"
   },
   "KS": {
    "path": "ks.json",
    "name": "Kansas",
-   "sha256": "a2117de5b1c9a71064afcb08c00f024663d3a1a3cf7821806e3f76cd2263ec05",
+   "sha256": "86d4ae35c8b8d2a28b7f8ead5c7d061d9c9030859b02cfec1eb08af79e10d3ae",
    "bytes": 53978,
    "built": "2026-11-18"
   },
   "KY": {
    "path": "ky.json",
    "name": "Kentucky",
-   "sha256": "b6309af9fc4facc493320b42a9018f2fb677a77a218ff55e6480c3f89c2eff0f",
-   "bytes": 47739,
+   "sha256": "00bb56c1162df08c87cdc9a95adb31e17c2b0242e0b6bd65b88da401a9db9920",
+   "bytes": 47565,
    "built": "2026-11-17"
   },
   "LA": {
    "path": "la.json",
    "name": "Louisiana",
-   "sha256": "270b622e643056d51f38932dca08fd6fcd730dd8b4081a1e9abcdb6d0d5b2e61",
-   "bytes": 49264,
+   "sha256": "aff96366bb731c366e0defd792dddf4dff925f081d0df8bbafcca076e2427833",
+   "bytes": 49270,
    "built": "2026-11-18"
   },
   "MD": {
    "path": "md.json",
    "name": "Maryland",
-   "sha256": "a753253cc97b713b10834aaa1916c8e3e1d1f6d9586c7277553496664efcc046",
-   "bytes": 59915,
+   "sha256": "2694ca51b3d7daa3d6862f8a88443825a103be5aa8ae1f8f78c12f7386a09b7e",
+   "bytes": 60265,
    "built": "2026-11-17"
   },
   "ME": {
    "path": "me.json",
    "name": "Maine",
-   "sha256": "f7285b3e81667232bfb320ed43ed424629667853285bb0f6761756dbb6058a74",
-   "bytes": 71478,
+   "sha256": "58a2aca4bc090b7cf12c9f9ad751abc4d10a743e633fec3fcebdefd4e65fff93",
+   "bytes": 71562,
    "built": "2026-11-14"
   },
   "MI": {
    "path": "mi.json",
    "name": "Michigan",
-   "sha256": "42ed5c491660db44cf18c99692ecf2c919719a6a3f104cde0f9c03ca14785eeb",
-   "bytes": 55696,
+   "sha256": "124e9c33438c24b42ada30c9a0fa035876ab132fce0d5405f88bf81511e2b1c4",
+   "bytes": 55694,
    "built": "2026-11-14"
   },
   "MN": {
    "path": "mn.json",
    "name": "Minnesota",
-   "sha256": "ae88f5e7106fa7c54fbaf28934cb91fca3d994bb5da30e0b6dcc0572b6422c8a",
-   "bytes": 68700,
+   "sha256": "b65da6f6229b5c27ea0e94e0422e0be4742eb079ac680cfa058a4587705c4352",
+   "bytes": 68175,
    "built": "2026-11-17"
   },
   "MO": {
    "path": "mo.json",
    "name": "Missouri",
-   "sha256": "8d7d2477323370a4885ef03e5f939489a4b993309d540c2a6021fc92e3e5921e",
-   "bytes": 66331,
+   "sha256": "a2183900d7a54cc8e3e94800b390e1bfae25b4209e08253bb662cceaac672dae",
+   "bytes": 66157,
    "built": "2026-11-17"
   },
   "MS": {
    "path": "ms.json",
    "name": "Mississippi",
-   "sha256": "42686102e7bed1611d81c6fbfda47d0a0b6d8bccbe3ede4ca8ec6d16afe46f6f",
-   "bytes": 43606,
+   "sha256": "a79cdea574d53036862be5eff3db44519771388932a0dcaea15748065f80b591",
+   "bytes": 49905,
    "built": "2026-11-18"
   },
   "MT": {
    "path": "mt.json",
    "name": "Montana",
-   "sha256": "fc94908b79b761de1c5fa5ff7fb67078edf44072e3a55bd56ee96b12ea065714",
-   "bytes": 56513,
+   "sha256": "904b9e879f70158b2f94f125fc2200f75b3f944d65e4299363e839f166c0d7a4",
+   "bytes": 56593,
    "built": "2026-11-18"
   },
   "NC": {
    "path": "nc.json",
    "name": "North Carolina",
-   "sha256": "7659f424e8ef331448a02da55d1e70168b4ac575532e35eae5f9bc8bed98f8e2",
-   "bytes": 58060,
+   "sha256": "1a9d7934a43dbd51a6e79dfeacc50e1952cc81c225ace6ed08595ecb9c6eb2ac",
+   "bytes": 58119,
    "built": "2026-11-15"
   },
   "ND": {
    "path": "nd.json",
    "name": "North Dakota",
-   "sha256": "3f40f4a7eb50de08f7d90c46af3d11144295aba23ba146ca8a12394eaddfdc5e",
-   "bytes": 41380,
+   "sha256": "88af04400b22a8f3005c35d49951ec63733588593a8b87f92b090f0d3976b4a6",
+   "bytes": 41724,
    "built": "2026-11-18"
   },
   "NE": {
    "path": "ne.json",
    "name": "Nebraska",
-   "sha256": "4f161d814067bc68d7783e246bcf6edc71fb35ae7e4940635124168771919e5c",
+   "sha256": "c77a9b76add013ffd47e1d356a6b7f5b4a90afc0b943e9c45b773c24cd52ab11",
    "bytes": 25318,
    "built": "2026-11-18"
   },
   "NH": {
    "path": "nh.json",
    "name": "New Hampshire",
-   "sha256": "1693e981f26f13dc443d346bda9a88216553aab7ce43655731c9f9b219043086",
+   "sha256": "ee31dd371ebbfe3d85a393613e4058f9bde1ab39ff96df62961f4c0e9960e8cc",
    "bytes": 222596,
    "built": "2026-11-18"
   },
   "NJ": {
    "path": "nj.json",
    "name": "New Jersey",
-   "sha256": "0f501ff264e32502497252a0d41cc1918802920b1becc3b8f68487d75c76d819",
+   "sha256": "9d6f068dc1138d5fefe287667a140fc1664a92b6e993829e168c320beb96a4d9",
    "bytes": 34068,
    "built": "2026-11-15"
   },
   "NM": {
    "path": "nm.json",
    "name": "New Mexico",
-   "sha256": "f4cfd2dff5cffaf0862ac7f52f2ff0c227c3859a39ffd31044c015c3cdf4dec9",
+   "sha256": "ee836734820708452940a5bbe138e0517c85fcc9f788f1ddca0f197a52e7ffce",
    "bytes": 32963,
    "built": "2026-11-18"
   },
   "NV": {
    "path": "nv.json",
    "name": "Nevada",
-   "sha256": "e9c9076e6f41836657c51c237f8b8d87d67f4d455c4105521a7a145e67e02afc",
+   "sha256": "84caaf742d358069ce38c4c93d263d8e4bc11189335ebe02660cf4ae51eae69d",
    "bytes": 18562,
    "built": "2026-11-18"
   },
   "NY": {
    "path": "ny.json",
    "name": "New York",
-   "sha256": "78f87a5ea17a0006f1c8599503649af5a1da181657e0380bd029ba676fcc4bfa",
+   "sha256": "3fbd791c707ef77b7cf2cb29c3fc2be04442e5d30cc314ca4ba155dc9af688ad",
    "bytes": 74021,
    "built": "2026-11-14"
   },
   "OH": {
    "path": "oh.json",
    "name": "Ohio",
-   "sha256": "006100c8a5c885c96a9dd77d6a285311c4bccfed2897ce8778f60e7b4edc504b",
-   "bytes": 49091,
+   "sha256": "4eec359fb4ace73bf757ea3f52dd75d7cc6c2bce69b30ed59831d2a85411c93c",
+   "bytes": 49096,
    "built": "2026-11-14"
   },
   "OK": {
    "path": "ok.json",
    "name": "Oklahoma",
-   "sha256": "f32e7f6629991576d018616a18fc002443ca3474c417f5648cee30e1ed38740b",
+   "sha256": "e7d27fe186a4ff0d0d935bdf126785b65c933857383e90524ca393a3a1ca3ffc",
    "bytes": 38385,
    "built": "2026-11-18"
   },
   "OR": {
    "path": "or.json",
    "name": "Oregon",
-   "sha256": "cfa7f9583c4a8fc64d9d56c3d6a3993bf1c7371bc5c440b889015eb75b6da060",
+   "sha256": "ab093a65b88d2bcb37103be67ad525d919ae5dc6a72b90b1a9cd64808e24d76e",
    "bytes": 28180,
    "built": "2026-11-17"
   },
   "PA": {
    "path": "pa.json",
    "name": "Pennsylvania",
-   "sha256": "d57533ea5f976c47a70a1b66ddd703a43e3bd0ecc8db7aa52ef5a928157968ac",
+   "sha256": "d1db4b99c21663fedbd41908db1ed1e071ecd2ec2b4175a02374968f0791c3d6",
    "bytes": 81270,
    "built": "2026-11-14"
   },
@@ -286,84 +286,84 @@
   "RI": {
    "path": "ri.json",
    "name": "Rhode Island",
-   "sha256": "39f9459fed9347d55657d635fb2959a7227a7ed23140f0b6c902ef6bef7b9a34",
+   "sha256": "c2187bcf5f23f0fcfa5a94bf875d2dd445c35410e0d3189ebac8dd22f287f16d",
    "bytes": 34460,
    "built": "2026-11-14"
   },
   "SC": {
    "path": "sc.json",
    "name": "South Carolina",
-   "sha256": "ca8ec3ed519e05d75bbb95d3e6d8e3d665ffa4b18b9d637787d023a6caaeacbd",
+   "sha256": "ce77c18c8bf0e9d36d5525dc48e224eb664563de7038d65c178df3e4512b62dd",
    "bytes": 47983,
    "built": "2026-11-17"
   },
   "SD": {
    "path": "sd.json",
    "name": "South Dakota",
-   "sha256": "90bd19ea76999aa73a4caf2c3497fdf161b773c90cb2b2d397824f50af75657c",
-   "bytes": 43798,
+   "sha256": "32cac642bb1790da889a9b731647e64d2b981f08882136794303d445e8d9a812",
+   "bytes": 43620,
    "built": "2026-11-18"
   },
   "TN": {
    "path": "tn.json",
    "name": "Tennessee",
-   "sha256": "77d72b50912f622752ba70a8803f3ebc098f2ecc4af8eadcca087fdb149d1d2b",
-   "bytes": 38212,
+   "sha256": "faabe218ec8bb092bc9d398214164a0512b82c5adf21db05aa50e6e6880ab6dd",
+   "bytes": 38276,
    "built": "2026-11-17"
   },
   "TX": {
    "path": "tx.json",
    "name": "Texas",
-   "sha256": "17a895bc8ecbd6c0d18188729187fd2dd016b93275437ec5d917793d178e6b20",
-   "bytes": 76994,
+   "sha256": "7ba2c611a0b3da8ddfb64e9e78bf4ed34eedc3dd3470a93985c8d8917785e6cb",
+   "bytes": 77090,
    "built": "2026-11-14"
   },
   "UT": {
    "path": "ut.json",
    "name": "Utah",
-   "sha256": "ac68ca1e945a0bdba4ad0452a4df60ce8b8a175ef410659cf524846045f5823a",
-   "bytes": 36427,
+   "sha256": "c197add7654e5291fd572300a508272780fc6e29fe788213b4e83194832b963b",
+   "bytes": 36512,
    "built": "2026-11-18"
   },
   "VA": {
    "path": "va.json",
    "name": "Virginia",
-   "sha256": "af0a7c2cdeaaca010f91e60bd3bf07c98cd575d84104eb6e54576c43763a3f8b",
+   "sha256": "c95e3974e87c7c503dd292d66b292ad31d4c6dd2f5c7a5fc0dba400ccfd2d4de",
    "bytes": 37808,
    "built": "2026-11-15"
   },
   "VT": {
    "path": "vt.json",
    "name": "Vermont",
-   "sha256": "2f5afc9f0dd714e0200994c8ebb6b4daab22b9676219b7cefcb795639366a081",
+   "sha256": "d0012d9668f5689f7c12d0e9ae7de45acb6011c25b220ee4892d20fafb625e3f",
    "bytes": 67234,
    "built": "2026-11-18"
   },
   "WA": {
    "path": "wa.json",
    "name": "Washington",
-   "sha256": "1a16c8dece74497d91151639999d95ebe2bcf0979536a7a34f00644b784f83d1",
-   "bytes": 46916,
+   "sha256": "31ef74807f4171e0511417f5a82bd267853b73457451191fabf3cb41469d0b44",
+   "bytes": 46564,
    "built": "2026-11-15"
   },
   "WI": {
    "path": "wi.json",
    "name": "Wisconsin",
-   "sha256": "087d04559dcc6c49b116e9432a79c8a8f87b9cce3cb15d1e209b71a08c4b351f",
+   "sha256": "e7296b14d7fe1771632381a6b47f004c6650cbbd5fb9aa98b0b7bb9e9bb4f0f8",
    "bytes": 45881,
    "built": "2026-11-17"
   },
   "WV": {
    "path": "wv.json",
    "name": "West Virginia",
-   "sha256": "80c3295f434a07842820bcde402050221b70e2a4ea1b6cac04b57462e3ca77a4",
-   "bytes": 48073,
+   "sha256": "225037fd9ae35a38e69ea962a8114af8c0fce97e1095231bcef09c2ccabd5c61",
+   "bytes": 47271,
    "built": "2026-11-18"
   },
   "WY": {
    "path": "wy.json",
    "name": "Wyoming",
-   "sha256": "062f6e9634301d2fd1e32e8e7a5e3f1165e3b29da8b2a521614d8fcd9b9810a9",
+   "sha256": "bed4513d8a47657d47f73d03e8c6abae523aaaff1a4c6f57dcc5441624f19b15",
    "bytes": 34841,
    "built": "2026-11-18"
   }
