@@ -1,14 +1,14 @@
 {
  "schema": 1,
- "version": "2026-12-05T15:29:05Z",
- "built": "2026-12-05",
+ "version": "2026-12-06T21:16:48Z",
+ "built": "2026-12-06",
  "states": {
   "MA": {
    "path": "ma.json",
    "name": "Massachusetts",
-   "sha256": "5589cdf8d0f20e451d3220a2a6fabe6b2887b711ca55c6bc40a5332633b8dba7",
+   "sha256": "73f4bb3530128615d38bdd9b85f816b2d87af8c796d989ab36234b009b467c91",
    "bytes": 80974,
-   "built": "2026-12-05"
+   "built": "2026-12-06"
   },
   "AK": {
    "path": "ak.json",
@@ -216,9 +216,9 @@
   "NH": {
    "path": "nh.json",
    "name": "New Hampshire",
-   "sha256": "cd4980dc76dc566473d05f0044cd9f8887ea71dbb2faa86db25e80a788a2f436",
-   "bytes": 119655,
-   "built": "2026-11-18"
+   "sha256": "e15d6ee14dea3a9d433203d73c0a20238296593a3764ce96305cddf210f06942",
+   "bytes": 130289,
+   "built": "2026-12-06"
   },
   "NJ": {
    "path": "nj.json",
